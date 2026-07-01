@@ -1,0 +1,116 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-color: #1f2039;
+}
+/* header */
+
+header{
+    background-color: white;
+    padding: 8px 16px;
+}
+header, nav, .logo{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    text-decoration: none; 
+}
+nav ul li, a{
+    text-decoration: none; 
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    padding: 15px 20px;
+    color: black;
+    font-family: "Manrope", sans-serif;
+    font-weight: 400;
+}
+
+/* main */
+.a-propos-photos{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 1200px;
+}
+.a-propos-photos div{
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    justify-content: center;
+    margin: 15px;
+}
+.a-propos-photos div img{
+    width: 170px;
+    height: 170px;
+}
+.a-propos-photos p,h4,ul,li{
+    color: white;
+    font-family: "Manrope", sans-serif;
+}
+.a-propos-photos h2{
+    color: #8285ed;
+    font-family: "Manrope", sans-serif;
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 400;
+    margin-right: 250px;
+    padding: 40px 0px;
+    padding-right: 160px;
+    margin-right: 300px;
+}
+.a-propos-photos p{
+    padding: 40px 500px;
+}
+.a-propos-photos h4{
+    padding-right: 450px;
+    font-size: 20px;
+}
+.a-propos-photos li{
+    padding-right: 300px;
+}
+.a-propos-photos ul{
+    padding-top: 30px;
+}
+
+.conteneur-boutton{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.boutton{
+    background: linear-gradient(#8E86B5, #ACAEED);
+    padding: 5px 5px;
+    margin-top: 50px;
+    cursor: pointer;
+    border: none;
+    border-radius: 100px;
+}
+.boutton a{
+    text-align: justify;
+    font-size: 16px;
+}
+
+/* footer */
+footer, footer div{
+    background-color: white;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    text-decoration: none; 
+}
+a{
+    text-decoration: none; 
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    padding: 15px 20px;
+    color: black;
+    font-family: "Manrope", sans-serif;
+    font-weight: 400;
+}

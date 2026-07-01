@@ -1,0 +1,64 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-color: #1f2039;
+}
+/* header */
+
+header{
+    background-color: white;
+    padding: 8px 16px;
+}
+header, nav, .logo{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    text-decoration: none; 
+}
+nav ul li, a{
+    text-decoration: none; 
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    padding: 15px 20px;
+    color: black;
+    font-family: "Manrope", sans-serif;
+    font-weight: 400;
+}
+
+/* main */
+.entete{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 100px 120px;
+    margin: auto;
+}
+
+.entete h1{
+    color: #8285ed;
+    font-family: "Montserrat", sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 50px;
+}
+
+.conteneur-boutton{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.boutton{
+    background: linear-gradient(#8E86B5, #ACAEED);
+    padding: 5px 5px;
+    cursor: pointer;
+    border: none;
+    border-radius: 100px;
+}
+.boutton a{
+    text-align: justify;
+    font-size: 16px;
+}
